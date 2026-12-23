@@ -2,7 +2,7 @@
 
 A modern, glassmorphic typing speed test web app inspired by Monkeytype — built with vanilla HTML, CSS, and JavaScript.
 
-**Live Demo:** [https://adisiwach.github.io/Typewriter/](https://adisiwach.github.io/Typewriter/)
+
 
 ## Features
 
@@ -16,10 +16,4 @@ A modern, glassmorphic typing speed test web app inspired by Monkeytype — buil
 - **Command Palette & Shortcuts**: Press `Ctrl/⌘ + K` for quick commands, `Tab + Enter` to restart, and `Ctrl/⌥ + ⌫` to delete a word.
 - **Local Personal Bests**: Automatically tracks records and recent session history in `localStorage`.
 
-## Run Locally
 
-Open `index.html` directly in your browser, or start a local server:
-
-```bash
-python3 -m http.server 8123
-```
